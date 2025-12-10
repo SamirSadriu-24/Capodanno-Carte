@@ -1,0 +1,98 @@
+/* css reset */
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  color:white;
+}
+
+.container{
+  width: 100vw;
+  height: 100vh;
+  background-color: rgb(1, 86, 1);
+  display:flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.card-container{
+  display:flex;
+  height: 90vh;
+  width: 90vw;
+  border:2px solid white;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.spiegazione{
+  padding-left: 30px;
+  display:flex;
+  gap:20px;
+  width: 30vw;
+  height: 30vh;
+}
+
+.spiegazione-container{
+  display:flex;
+  flex-direction: column;
+  gap:20px;
+  h2{
+    font-size: 30px;
+  }
+  .black{
+    color:black
+  }
+  .red{
+    color:red;
+  }
+
+  p{
+    font-size: 20px;
+  }
+}
+
+.shuffle{
+  height: 70vh;
+  width: 70vw;
+  display:flex;
+  align-items: center;
+  margin-left: 50px;
+  justify-content: flex-start;
+  gap:10px;
+
+  button{
+    padding:10px;
+    border-radius: 25px;
+    color:white;
+    background-color: rgb(1, 86, 1);
+    border: 2px,solid white;
+  }
+
+  button:disabled{
+    color:red;
+    border:2px, solid red;
+  }
+}
+
+.card-shuffle{W
+  img{
+    width: 100px;
+    height: 120px;
+  }
+
+  p{
+    text-align: center;
+    color:white;
+    text-transform: uppercase;
+  }
+}
+
+.shuffle-inside{
+  display:flex;
+  align-items: center;
+  gap: 10px;
+}
